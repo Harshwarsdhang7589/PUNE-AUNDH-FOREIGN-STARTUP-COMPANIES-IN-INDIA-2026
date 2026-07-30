@@ -1,7 +1,8 @@
 # PUNE-AUNDH-FOREIGN-STARTUP-COMPANIES-IN-INDIA-2026
 
-#Companies i apply Everyday are:
-###Laptop:
+# Companies i apply Everyday are:
+
+### Laptop: [ LIVE 2026 ]               
 1. Linkedin
 2. Naukri
 3. Wellfound
@@ -11,12 +12,18 @@
 7. Cutshort
 8. Indeed
    
-   ### Mobile:
+#### Mobile:
    1. WorkIndia
    2. Acciojob
    3. JobHai
    4. APNA
+
+# How to apply for  Startups in Pune Based :    
+
+--
+
 Mapping hidden tech companies in Pune for internships
+
 --
 
 # there are many companies are of small and came outside of india and settled in pune/aundh and many other citites of pune and when we try to search on gmap: " startup companies in aundh ' then it don't show and also not viisble but if i search directly name then that comapny will be visible this happens most of the times .So i wanted to ask when companies from outside india comapny and settle in pune or ther citites area then how to see that companies and even that comapnies must be registered na to government then where to find this database of companies
