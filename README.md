@@ -1,4 +1,20 @@
 # PUNE-AUNDH-FOREIGN-STARTUP-COMPANIES-IN-INDIA-2026
+
+##Companies i apply Everyday are:
+**Laptop:
+1. Linkedin
+2. Naukri
+3. Wellfound
+4. Foundit
+5. Arc.dev
+6. unstop
+7. Cutshort
+8. Indeed
+   ** Mobile:
+   1. WorkIndia
+   2. Acciojob
+   3. JobHai
+   4. APNA
 Mapping hidden tech companies in Pune for internships
 --
 
