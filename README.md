@@ -1,7 +1,7 @@
 # PUNE-AUNDH-FOREIGN-STARTUP-COMPANIES-IN-INDIA-2026
 
-##Companies i apply Everyday are:
-**Laptop:
+#Companies i apply Everyday are:
+###Laptop:
 1. Linkedin
 2. Naukri
 3. Wellfound
@@ -10,7 +10,8 @@
 6. unstop
 7. Cutshort
 8. Indeed
-   ** Mobile:
+   
+   ### Mobile:
    1. WorkIndia
    2. Acciojob
    3. JobHai
