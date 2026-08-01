@@ -11,6 +11,7 @@
 6. unstop
 7. Cutshort
 8. Indeed
+9. Goodspace ai
    
 #### Mobile:
    1. WorkIndia
