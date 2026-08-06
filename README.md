@@ -19,6 +19,12 @@
    3. JobHai
    4. APNA
 
+#### Linkedin Account : 
+   1. Anikaay Integration link: https://www.linkedin.com/company/anikaayintegration/posts/
+   2. Carer for freshers  link: https://www.linkedin.com/company/career-for-freshers/posts/
+
+
+      
 # How to apply for  Startups in Pune Based :    
 
 --
